@@ -8,6 +8,6 @@ LA API funciona con un sistema combinado de código de estación y APIkey
 
 |Función|Estado|Observaciones|
 |:-----:|:----:|:-----------:|
-|Enviar datos de una estación|Disponible||
+|Enviar datos de una estación|Disponible|https://github.com/meteoclimatic/API_V3/wiki/Endpoint-para-env%C3%ADo-de-datos|
 |Obtener datos de una estación en tiempo real|Disponible||
 |Obtener datos de un conjunto de estaciones|En Desarrollo||
