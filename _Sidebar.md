@@ -6,5 +6,5 @@
         *   [[Caso General]]
             * [[Caso especial con protocolo Ecowitt]]
             * [[Caso especial con protocolo Wunderground]]
-        *   [[Consulta de datos]]
+    *   [[Consulta de datos]]
 *   [[Preguntas Frecuentes]]
