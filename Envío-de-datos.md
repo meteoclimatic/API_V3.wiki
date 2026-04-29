@@ -9,6 +9,7 @@ Tipo de solicitud: POST
 Solo es necesaria una cabecera en el POST
 
 |Cabecera|Explicación|
+|:---:|:---:|
 |APIkey|APIkey del observador|propietario|
 
 ## Cuerpo del POST
