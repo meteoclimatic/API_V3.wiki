@@ -1,6 +1,6 @@
 En determinados casos, el observador puede enviar los datos de su estación utilizando el protocolo Ecowitt.
 
-Esto es especialmente útil, no solo para las estaciones Ecowitt, sino para aquellas estaciones especiales o autoconstruidas.
+Esto es especialmente útil para estaciones especiales o autoconstruidas.
 
 Endpoint: **https://api.ecowitt.net/api/v3/station/wxupdate/COD/APIkey**
 
@@ -44,3 +44,5 @@ Todos los datos meteorológicos irán en el cuerpo del POST e irán codificados 
 Los separadores decimales podrán ser el punto o la coma indiferentemente.
 
 La dirección del viento puede ser informada con los puntos cardiles: N, NE, NNE, etc, etc, pero es preferible el envío de grados azimutales
+
+### IMPORTANTE: Las estaciones Ecowitt ya tienen integrado esta API en su firmware. Solo tendrás que rellenar los datos en la APP WSView+ o en la APP Ecowitt tal como se indica en la configuración de la estación, en la pestaña API
