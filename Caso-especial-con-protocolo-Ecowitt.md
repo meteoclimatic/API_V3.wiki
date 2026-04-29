@@ -2,7 +2,7 @@ En determinados casos, el observador puede enviar los datos de su estación util
 
 Esto es especialmente útil para estaciones especiales o autoconstruidas.
 
-Endpoint: **https://api.ecowitt.net/api/v3/station/wxupdate/COD/APIkey**
+Endpoint: **https://api.m11c.net/v3/station/wxupdate/COD/APIkey**
 
 Siendo:
 
