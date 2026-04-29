@@ -1,4 +1,3 @@
-*   [[Home]]
 *   [[API V3]]
     *   [[APIkey]]
     *   [[Código de estación]]
