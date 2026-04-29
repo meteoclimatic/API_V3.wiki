@@ -1,8 +1,12 @@
-La URL común para la API V3 de Meteoclimatic es
+## URL
 
-https://api.m11c.net/v3/station/
+La URL de la API V3 de Meteoclimatic es:
+
+**https://api.m11c.net/v3/station/**
 
 De esta URL dependerán los diferentes endpoint en función de lo que vayamos a hacer con la API.
+
+En el caso especial de los envíos con protocolos Ecowitt y Wunderground, no se usará https://api.m11c.net/v3/station sino http://api.m11c.net/v3/station
 
 LA API funciona con un sistema combinado de código de estación y APIkey
 
