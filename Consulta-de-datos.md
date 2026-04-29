@@ -20,7 +20,9 @@ En el caso de enviar un QUERY GET el APIkey debe incluirse en el cuerpo del QUER
 
 `https://api.m11c.net/v3/station/currentdata?stationcode=XXXXXX&apikey=yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy`
 
-El resultado se devolverá en formato JSON
+## Respuesta
+
+La respuesta se recibirá en formato JSON
 
 `
 {
