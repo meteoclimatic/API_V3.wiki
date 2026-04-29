@@ -1,6 +1,6 @@
 El observador puede consultar los datos de su estación.
 
-Endpoint: **https://api.ecowitt.net/api/v3/station/currentdata?stationcode=XXXXXX**
+Endpoint: **https://api.m11c.net/v3/station/currentdata?stationcode=XXXXXX**
 
 Donde XXXXXX debe sustituirse por el código de estación en Meteoclimatic
 
@@ -30,9 +30,9 @@ El resultado se devolverá en formato JSON
     "data": {
         "ID": 3337,
         "stationCode": "M1950",
-        "name": "Rivas Test GW2000",
-        "coord_X": -3.52,
-        "coord_Y": 40.356,
+        "name": "Test GW2000",
+        "coord_X": -3.00,
+        "coord_Y": 40.00,
         "elevation": 622,
         "updated": "2026-04-29 16:29:23",
         "mainQuality": 0,
