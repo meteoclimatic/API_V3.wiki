@@ -13,7 +13,7 @@ LA API funciona con un sistema combinado de código de estación y APIkey
 |Obtener datos de una estación en tiempo real|Disponible||
 |Obtener datos de un conjunto de estaciones|En Desarrollo||
 
-##Códigos de Error
+## Códigos de Error
 |Código|Explicación|
 |:----:|:---------:|
 |200|Aceptado|
