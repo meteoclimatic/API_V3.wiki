@@ -1,0 +1,6 @@
+*   [[Home]]
+*   [[Instalación]]
+*   [[Uso de la API]]
+    *   [[Autenticación]]
+    *   [[Endpoints]]
+*   [[Preguntas Frecuentes]]
