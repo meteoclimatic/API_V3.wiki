@@ -36,9 +36,9 @@ Todos los datos meteorológicos irán en el cuerpo del POST e irán codificados 
 |maxdailygust|Máxima racha de viento del día en millas por hora|maxdailygustkph|Máxima racha de viento del día en kilómetros por hora
 |solarradiation|Radiación solar en W/metro cuadrado|
 |uv|Índice de radiación UV|
-|dailyrainin|Precipitación acumulada en el día actual en pulgadas|dailyrainin|Precipitación acumulada en el día actual en milímetros|
-|monthlyrainin|Precipitación acumulada en el mes actual en pulgadas|monthlyrainin|Precipitación acumulada en el mes actual en milímetros|
-|yearlyrainin|Precipitación acumulada en el año actual en pulgadas|yearlyrainin|Precipitación acumulada en el año actual en milímetros|
+|dailyrainin|Precipitación acumulada en el día actual en pulgadas|dailyrainmm|Precipitación acumulada en el día actual en milímetros|
+|monthlyrainin|Precipitación acumulada en el mes actual en pulgadas|monthlyrainmm|Precipitación acumulada en el mes actual en milímetros|
+|yearlyrainin|Precipitación acumulada en el año actual en pulgadas|yearlyrainmm|Precipitación acumulada en el año actual en milímetros|
 
 
 Los separadores decimales podrán ser el punto o la coma indiferentemente.
