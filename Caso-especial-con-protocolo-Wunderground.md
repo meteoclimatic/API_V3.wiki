@@ -47,6 +47,6 @@ Los separadores decimales podrán ser el punto o la coma indiferentemente.
 
 La dirección del viento puede ser informada con los puntos cardiles: N, NE, NNE, etc, etc, pero es preferible el envío de grados azimutales
 
-###Ejemplo de un query:
+### Ejemplo de un query:
 
 `https://api.m11c.net/v3/wxupdate?ID=XXXXXX*&PASSWORD=xxxxxxxxxxxxxxxxxxxxxx&dateutc=now&tempf=64.4&humidity=75&winddir=168&windspeedmph=0.00&windgustmph=0.00&dailyrainin=0.000&monthlyrainin=1.480&yearlyrainin=8.020&solarradiation=0.00&UV=0&absbaromin=35.436&baromin=30.100`
