@@ -25,47 +25,22 @@ Todos los datos meteorológicos irán en el cuerpo del POST e irán codificados 
 
 |Clave|Explicación|Alternativa|Explicación|
 |:--:|:--:|:--:|:--:|
-|dateutc| En formato AAAA-MM-DD HH:MM.SS|
-|tempinf| Temperatura en Farenheit|tempinc|Temperatura en Celsius|
+|dateutc|En formato AAAA-MM-DD HH:MM.SS|
+|tempf|Temperatura en Farenheit|tempc|Temperatura en Celsius|
+|humidity|Humedad relativa del aire en %|
+|baromrelin|Presión relativa en InHg|baromrelhpa|Presión relativa en hPa|
+|baromabsin|Presión absoluta en InHg|baromabshpa|Presión Absoluta en hPa]
+|winddir|Dirección del viento en grados sexagesimales azimutales|
+|windspeedmph|Velocidad del viento en millas a la hora|windspeedkph|Velocidad del viento en kilómetros a la hora|
+|windgustmph|Velocidad racha de viento en millas a la hora|windgustkph|Velocidad de racha de viento en kilómetros a la hora|
+|maxdailygust|Máxima racha de viento del día en millas por hora|maxdailygustkph|Máxima racha de viento del día en kilómetros por hora
+|solarradiation|Radiación solar en W/metro cuadrado|
+|uv|Índice de radiación UV|
+|dailyrainin|Precipitación acumulada en el día actual en pulgadas|dailyrainin|Precipitación acumulada en el día actual en milímetros|
+|monthlyrainin|Precipitación acumulada en el mes actual en pulgadas|monthlyrainin|Precipitación acumulada en el mes actual en milímetros|
+|yearlyrainin|Precipitación acumulada en el año actual en pulgadas|yearlyrainin|Precipitación acumulada en el año actual en milímetros|
 
-    [humidityin] => 54
-    [baromrelin] => 29.985
-    [baromabsin] => 29.521
-    [tempf] => 68.18
-    [humidity] => 90
-    [vpd] => 0.069
-    [winddir] => 236
-    [winddir_avg10m] => 89
-    [windspeedmph] => 0.00
-    [windgustmph] => 0.00
-    [maxdailygust] => 13.65
-    [solarradiation] => 5.22
-    [uv] => 0
-    [rainratein] => 0.000
-    [eventrainin] => 3.390
-    [hourlyrainin] => 0.000
-    [last24hrainin] => 3.390
-    [dailyrainin] => 3.390
-    [weeklyrainin] => 3.390
-    [monthlyrainin] => 3.657
-    [yearlyrainin] => 25.539
-    [totalrainin] => 25.539
-    [temp1f] => 74.48
-    [humidity1] => 56
-    [temp3f] => 73.40
-    [humidity3] => 59
-    [soil_ec_hum1] => 58
-    [soil_ec_hum_ad1] => 1117
-    [soil_ec_temp1] => 75.56
-    [soil_ec1] => 610
-    [soil_ec_ad1] => 593
-    [console_batt] => 4.41
-    [wh65batt] => 0
-    [batt1] => 0
-    [batt3] => 0
-    [soil_ec_batt1] => 1.54
-    [freq] => 868M
-    [model] => WS3900A
-    [interval] => 60
 
 Los separadores decimales podrán ser el punto o la coma indiferentemente.
+
+La dirección del viento puede ser informada con los puntos cardiles: N, NE, NNE, etc, etc, pero es preferible el envío de grados azimutales
