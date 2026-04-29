@@ -29,7 +29,7 @@ Todos los datos meteorológicos irán en el cuerpo del POST e irán codificados 
 |tempf|Temperatura en Farenheit|tempc|Temperatura en Celsius|
 |humidity|Humedad relativa del aire en %|
 |baromrelin|Presión relativa en InHg|baromrelhpa|Presión relativa en hPa|
-|baromabsin|Presión absoluta en InHg|baromabshpa|Presión Absoluta en hPa]
+|baromabsin|Presión absoluta en InHg|baromabshpa|Presión Absoluta en hPa|
 |winddir|Dirección del viento en grados sexagesimales azimutales|
 |windspeedmph|Velocidad del viento en millas a la hora|windspeedkph|Velocidad del viento en kilómetros a la hora|
 |windgustmph|Velocidad racha de viento en millas a la hora|windgustkph|Velocidad de racha de viento en kilómetros a la hora|
