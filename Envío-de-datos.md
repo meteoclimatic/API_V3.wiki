@@ -13,9 +13,11 @@ Solo es necesaria una cabecera en el POST
 
 ## Cuerpo del POST
 
-Además de las variables a transmitir, como temperatura actual, humedad, etc, así como datos diarios, mensuales y anuales, se enviará el código de estación Meteoclimatic
+Además de las variables a transmitir, como temperatura actual, humedad, etc, así como datos diarios, mensuales y anuales, **se enviará el código de estación Meteoclimatic**
 
 El código de estación debe ir con el nombre stationcode
+
+Si no se transmite correctamente el código de estación se puede recibir el error "missing stationcode"
 
 Todos los datos del cuerpo irán codificados en url-encode
 
