@@ -1,6 +1,6 @@
 El observador puede enviar los datos de su estación.
 
-Endpoint: **https://api.ecowitt.net/api/v3/station/wxupdate**
+Endpoint: **https://api.m11c.net/v3/station/wxupdate**
 
 Tipo de solicitud: POST
 
