@@ -4,5 +4,7 @@
     *   [[Código de estación]]
     *   [[Endpoints]]
         *   [[Endpoint para envío de datos]]
+            * [[Caso especial con protocolo Ecowitt]]
+            * [[Caso especial con protocolo Wunderground]]
         *   [[Endpoints para consulta de datos]]
 *   [[Preguntas Frecuentes]]
