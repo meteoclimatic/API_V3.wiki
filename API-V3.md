@@ -6,8 +6,8 @@ De esta URL dependerán los diferentes endpoint en función de lo que vayamos a 
 
 LA API funciona con un sistema combinado de código de estación y APIkey
 
-|Función|Estado|Observaciones|
+|Función|Estado|Enlace|
 |:-----:|:----:|:-----------:|
-|Enviar datos de una estación|Disponible|https://github.com/meteoclimatic/API_V3/wiki/Endpoint-para-env%C3%ADo-de-datos|
+|Enviar datos de una estación|Disponible|[API Envío de Datos](https://github.com/meteoclimatic/API_V3/wiki/Endpoint-para-env%C3%ADo-de-datos)|
 |Obtener datos de una estación en tiempo real|Disponible||
 |Obtener datos de un conjunto de estaciones|En Desarrollo||
