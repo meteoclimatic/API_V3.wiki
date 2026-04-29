@@ -51,4 +51,4 @@ La dirección del viento puede ser informada con los puntos cardiles: N, NE, NNE
 
 `https://api.m11c.net/v3/wxupdate?ID=XXXXXX*&PASSWORD=xxxxxxxxxxxxxxxxxxxxxx&dateutc=now&tempf=64.4&humidity=75&winddir=168&windspeedmph=0.00&windgustmph=0.00&dailyrainin=0.000&monthlyrainin=1.480&yearlyrainin=8.020&solarradiation=0.00&UV=0&absbaromin=35.436&baromin=30.100`
 
-### IMPORTANTE: Algunas estaciones ya tienen integrado esta API en su firmware. Solo tendrás que rellenar los datos en la APP correspondiente tal como se indica en la sección de configuración de la estación, en la pestaña API, protocolo Wunderground
+### IMPORTANTE: Algunas estaciones ya tienen integrado esta API en su firmware. Solo tendrás que rellenar los datos en la APP correspondiente tal como se indica en la sección de configuración de la estación en Meteoclimatic, en la pestaña API, protocolo Wunderground
