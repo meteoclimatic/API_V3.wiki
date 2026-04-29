@@ -13,8 +13,24 @@ Tipo de solicitud: GET
 Al ser una petición tipo GET todos los datos meteorológicos, así como el código de estación y la APIkey irán en el QUERY separados por el signo "&"
 
 
-* COD = El código de estación Meteoclimatic
 * APIkey = La APIkey del observador/propietario de la estación.
+* COD = El código de estación Meteoclimatic
+
+**Atención: Para garantizar el funcionamiento con estaciones tipo Bresser o cualquier otra que calcula la presión relativa en base a un Offset sobre la presión absoluta, hay que indicar esto, obligatoriamente, detrás del código de estación:**
+
+*W si queremos que Meteoclimatic respete la presión indicada en el campo baromin o baromhpa
+
+De lo contrario, debemos indicar el offset que hemos usado en nuestra consola/pasarela/sensor para calcular la relativa.
+
+Por ejemplo, si hemos usando un offset de 65 hPa, indicaremos \*65
+
+Si hemos usado, 13 hPa, indicaremos \*13
+
+Si no sabemos el offset o de que hablamos, usa \*W
+
+Así, por ejemplo, el código de estación podría ser ID=LU1234\*72 o ID=LU1234\*W
+
+### Si no prestas atención a este punto, tendrás problemas con la presión y en consecuencia con la actualización de los datos de tu estación
 
 
 
