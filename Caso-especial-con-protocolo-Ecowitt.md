@@ -45,4 +45,4 @@ Los separadores decimales podrán ser el punto o la coma indiferentemente.
 
 La dirección del viento puede ser informada con los puntos cardiles: N, NE, NNE, etc, etc, pero es preferible el envío de grados azimutales
 
-### IMPORTANTE: Las estaciones Ecowitt ya tienen integrado esta API en su firmware. Solo tendrás que rellenar los datos en la APP WSView+ o en la APP Ecowitt tal como se indica en la configuración de la estación, en la pestaña API
+### IMPORTANTE: Las estaciones Ecowitt ya tienen integrado esta API en su firmware. Solo tendrás que rellenar los datos en la APP WSView+ o en la APP Ecowitt tal como se indica en la sección de la configuración de la estación en Meteoclimatic, en la pestaña API, protocolo Ecowitt.
