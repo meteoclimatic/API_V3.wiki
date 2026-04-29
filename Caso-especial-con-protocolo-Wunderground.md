@@ -2,9 +2,9 @@ En determinados casos, el observador puede enviar los datos de su estación util
 
 Esto es especialmente útil, no solo para estaciones tipo Bresser y para aquellas estaciones especiales o autoconstruidas.
 
-Endpoint: **https://api.ecowitt.net/api/v3/station/wxupdate?**
+Endpoint: **https://api.m11c.net/v3/station/wxupdate?**
 
-Para garantizar la compatibilidad de ciertos sistemas, la API también admite el endpoint **https://api.ecowitt.net/weatherstation/updateweatherstation?**
+Para garantizar la compatibilidad de ciertos sistemas, la API también admite el endpoint **https://api.m11c.net/weatherstation/updateweatherstation?**
 
 En determinadas ocasiones, si no se puede enviar datos en HTTPS, se puede utilizar HTTP
 
