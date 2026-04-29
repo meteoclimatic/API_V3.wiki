@@ -3,6 +3,6 @@
     *   [[APIkey]]
     *   [[Código de estación]]
     *   [[Endpoints]]
-    *     [[Endpoint para envío de datos]]
-    *     [[Endpoints para consulta de datos]]
+        *   [[Endpoint para envío de datos]]
+        *   [[Endpoints para consulta de datos]]
 *   [[Preguntas Frecuentes]]
