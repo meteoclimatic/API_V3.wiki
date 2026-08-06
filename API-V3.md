@@ -14,7 +14,8 @@ LA API funciona con un sistema combinado de código de estación y APIkey
 |Función|Estado|Enlace|
 |:-----:|:----:|:-----------:|
 |Enviar datos de una estación|Disponible|[API Envío de Datos](https://github.com/meteoclimatic/API_V3/wiki/Env%C3%ADo-de-datos)|
-|Obtener datos actuales de una estación|Disponible|[Consulta Datos Actuales](https://github.com/meteoclimatic/API_V3/wiki/Consulta-de-datos)|
+|Obtener datos actuales de una estación|Disponible|[Consulta Datos Actuales](https://github.com/meteoclimatic/API_V3/wiki/Consulta-de-datos-actuales)|
+|Obtener datos últimas 24 horas de una estación|Disponible|[Consulta Datos 24 horas](https://github.com/meteoclimatic/API_V3/wiki/Consulta-de-datos-24-horas)|
 |Obtener datos de un conjunto de estaciones|En Desarrollo||
 
 ## Códigos de Error
