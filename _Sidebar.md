@@ -8,4 +8,5 @@
     * [[Caso especial con protocolo Wunderground]]
 *   Consulta de datos
     *  [[Consulta de datos actuales]]
+    *  [[Consulta datos 24 horas]]
 *   [[Preguntas Frecuentes]]
