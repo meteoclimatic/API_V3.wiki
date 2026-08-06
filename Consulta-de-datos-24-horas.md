@@ -1,5 +1,7 @@
 # Consulta últimas 24 horas
 
+### IMPORTANTE: EL APIKEY DEBE SER EL DE UN USUARIO REGISTRADO, PERO NO TIENE QUE SER NECESARIAMENTE EL APIKEY DEL PROPIETARIO DE LA ESTACIÓN
+
 Con este endpoint, la API V3 de Meteoclimatic nos facilita la información de cada una de las actualizaciones de las últimas 24 horas de una estación.
 
 Endpoint: **https://api.m11c.net/v3/station/last24h?stationcode=XXXXXX**
