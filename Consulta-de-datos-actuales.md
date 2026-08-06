@@ -1,8 +1,3 @@
-Actualmente hay 2 endpoint para consultar datos a la API V3 de Meteoclimatic:
-
-* Datos actuales de una estación
-* Datos de las últimas 24 horas de una estación
-
 ### IMPORTANTE: EL APIKEY DEBE SER EL DE UN USUARIO REGISTRADO, PERO NO TIENE QUE SER NECESARIAMENTE EL APIKEY DEL PROPIETARIO DE LA ESTACIÓN
 
 # Consulta de los datos actuales de una estación
