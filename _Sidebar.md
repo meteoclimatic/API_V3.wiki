@@ -7,5 +7,5 @@
     * [[Caso especial con protocolo Ecowitt]]
     * [[Caso especial con protocolo Wunderground]]
 *   Consulta de datos
-    *  [[Consulta datos actuales]]
+    *  [[Consulta de datos actuales]]
 *   [[Preguntas Frecuentes]]
