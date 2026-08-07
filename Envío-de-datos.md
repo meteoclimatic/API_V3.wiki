@@ -30,98 +30,13 @@ Todos los datos del cuerpo irán codificados en url-encode
 <tr>
 <tr>
 <td>Temperatura<td>°C<td>-35 a +55°C<td>TMP<td>DHTM<td>DLTM<td>MHTM<td>MLTM<td>YHTM<td>YLTM</tr>
-
-
-
+<td>Humedad<td>% (int)<td>1 al 100%<td>HUM<td>DHHM<td>DLHM<td>MHHM<td>MLHM<td>YHHM<td>YLHM</tr>
+<td>Presión<td>hPa<td>700 a 1.060<td>BAR<td>DHBR<td>DLBR<td>MHBR<td>MLBR<td>YHBR<td>YLBR</tr>
+<td>Dirección Viento<td>° (int)<td>0 a 360<td>AZI</tr>
 
 </table>
-    "HUM": {
-        "label": "Humedad",
-        "type": "int",
-        "units": "%",
-        "range": {
-            "min": 1,
-            "max": 100
-        },
-        "current": {
-            "sensor": "HUM"
-        },
-        "extremes": {
-            "daily": {
-                "max": {
-                    "sensor": "DHHM",
-                    "label": "Humedad máxima"
-                },
-                "min": {
-                    "sensor": "DLHM",
-                    "label": "Humedad mínima"
-                }
-            },
-            "monthly": {
-                "max": {
-                    "sensor": "MHHM",
-                    "label": "Humedad máxima"
-                },
-                "min": {
-                    "sensor": "MLHM",
-                    "label": "Humedad mínima"
-                }
-            },
-            "yearly": {
-                "max": {
-                    "sensor": "YHHM",
-                    "label": "Humedad máxima"
-                },
-                "min": {
-                    "sensor": "YLHM",
-                    "label": "Humedad mínima"
-                }
-            }
-        }
-    },
-    "BAR": {
-        "label": "Presión atmosférica",
-        "type": "float",
-        "units": "hPa",
-        "range": {
-            "min": 700,
-            "max": 1060
-        },
-        "current": {
-            "sensor": "BAR"
-        },
-        "extremes": {
-            "daily": {
-                "max": {
-                    "sensor": "DHBR",
-                    "label": "Presión máxima"
-                },
-                "min": {
-                    "sensor": "DLBR",
-                    "label": "Presión mínima"
-                }
-            },
-            "monthly": {
-                "max": {
-                    "sensor": "MHBR",
-                    "label": "Presión máxima"
-                },
-                "min": {
-                    "sensor": "MLBR",
-                    "label": "Presión mínima"
-                }
-            },
-            "yearly": {
-                "max": {
-                    "sensor": "YHBR",
-                    "label": "Presión máxima"
-                },
-                "min": {
-                    "sensor": "YLBR",
-                    "label": "Presión mínima"
-                }
-            }
-        }
+
+
     },
     "AZI": {
         "label": "Dirección del viento",
