@@ -26,10 +26,10 @@ Todos los datos del cuerpo irán codificados en url-encode
 
 <table>
 <tr>
-<th>Variable<th>Descripción<th>Unidades<th>Rango<th>Actual<th>Máx.Diaria<th>Mín Diaria<th>Máx.Mensual<th>Mín.Mensual<th>Máx.Anual<th>Mín.Anual
+<th>Variable<th>Unidades<th>Rango<th>Actual<th>Máx.Diaria<th>Mín Diaria<th>Máx.Mensual<th>Mín.Mensual<th>Máx.Anual<th>Mín.Anual
 <tr>
 <tr>
-<td>TMP<td>Temperatura<td>°C<td>-35 a +55°C<td>TMP<td>DHTM<td>DLTM<td>MHTM<td>MLTM<td>YHTM<td>YLTM</tr>
+Temperatura<td>°C<td>-35 a +55°C<td>TMP<td>DHTM<td>DLTM<td>MHTM<td>MLTM<td>YHTM<td>YLTM</tr>
 
 
 
