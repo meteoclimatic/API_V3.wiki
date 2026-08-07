@@ -34,8 +34,8 @@ Todos los datos del cuerpo irán codificados en url-encode
 <tr><td>Dirección Viento<td>° (int)<td>0 a 360<td>AZI</tr>
 <tr><td>Velocidad Viento<td>kmh<td>0 a 250<td>WND<td>DGST<td><td>MGST<td><td>YGST</tr>
 <tr><td>Precipitación<td>mm<td>0 a 9999<td>PCP<td>DPCP<td><td>MPCP<td><td>YPCP</tr>
-<TR><TD>Radiación Solar<td>Wm<sup>2</sup>0 a 1.380<td>SUN<td><td>DSUN<td><td>MSUN<td><td>YSUN</tr>
-
+<TR><TD>Radiación Solar<td>Wm<sup>2</sup> (int)<td>0 a 1.380<td>SUN<td><td>DSUN<td><td>MSUN<td><td>YSUN</tr>
+<tr><td>Radiación UV<td><td>0 a 9999 (int)<td>UVI<td>DUVI<td><td>MUVI<td><td>YUVI</tr>
 
 </table>
 
@@ -43,71 +43,8 @@ Todos los datos del cuerpo irán codificados en url-encode
 
 
 
-    },
-    "SUN": {
-        "label": "Radiación solar",
-        "type": "int",
-        "units": "W/m2",
-        "range": {
-            "min": 0,
-            "max": 1380
-        },
-        "current": {
-            "sensor": "SUN"
-        },
-        "extremes": {
-            "daily": {
-                "max": {
-                    "sensor": "DSUN",
-                    "label": "Radiación solar máxima"
-                }
-            },
-            "monthly": {
-                "max": {
-                    "sensor": "MSUN",
-                    "label": "Radiación solar máxima"
-                }
-            },
-            "yearly": {
-                "max": {
-                    "sensor": "YSUN",
-                    "label": "Radiación solar máxima"
-                }
-            }
-        }
-    },
-    "UVI": {
-        "label": "Índice UV",
-        "type": "int",
-        "units": "/6",
-        "range": {
-            "min": 0,
-            "max": 9999
-        },
-        "current": {
-            "sensor": "UVI"
-        },
-        "extremes": {
-            "daily": {
-                "max": {
-                    "sensor": "DUVI",
-                    "label": "Índice UV máximo"
-                }
-            },
-            "monthly": {
-                "max": {
-                    "sensor": "MUVI",
-                    "label": "Índice UV máximo"
-                }
-            },
-            "yearly": {
-                "max": {
-                    "sensor": "YUVI",
-                    "label": "Índice UV máximo"
-                }
-            }
-        }
-    },
+
+
     "PM1": {
         "label": "Partículas PM1",
         "type": "int",
