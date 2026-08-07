@@ -32,9 +32,9 @@ Todos los datos del cuerpo irán codificados en url-encode
 <tr><td>Humedad<td>% (int)<td>1 al 100%<td>HUM<td>DHHM<td>DLHM<td>MHHM<td>MLHM<td>YHHM<td>YLHM</tr>
 <tr><td>Presión<td>hPa<td>700 a 1.060<td>BAR<td>DHBR<td>DLBR<td>MHBR<td>MLBR<td>YHBR<td>YLBR</tr>
 <tr><td>Dirección Viento<td>° (int)<td>0 a 360<td>AZI</tr>
-<tr><td>Velocidad Viento<td>kmh<td>0 a 250<td>WND<td>DGST<td>MGST<td>YGST</tr>
-<tr><td>Precipitación<td>mm<td>0 a 9999<td>PCP<td>DPCP<td>MPCP<td>YPCP</tr>
-<TR><TD>Radiación Solar<td>Wm<sup>2</sup>0 a 1.380<td>SUN<td>DSUN<td><td>MSUN<td><td>YSUN</tr>
+<tr><td>Velocidad Viento<td>kmh<td>0 a 250<td>WND<td>DGST<td><td>MGST<td><td>YGST</tr>
+<tr><td>Precipitación<td>mm<td>0 a 9999<td>PCP<td>DPCP<td><td>MPCP<td><td>YPCP</tr>
+<TR><TD>Radiación Solar<td>Wm<sup>2</sup>0 a 1.380<td>SUN<td><td>DSUN<td><td>MSUN<td><td>YSUN</tr>
 
 
 </table>
