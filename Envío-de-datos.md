@@ -28,11 +28,10 @@ Todos los datos del cuerpo irán codificados en url-encode
 <tr>
 <th>Variable<th>Unidades<th>Rango<th>Actual<th>Máx.Diaria<th>Mín Diaria<th>Máx.Mensual<th>Mín.Mensual<th>Máx.Anual<th>Mín.Anual
 <tr>
-<tr>
-<td>Temperatura<td>°C<td>-35 a +55°C<td>TMP<td>DHTM<td>DLTM<td>MHTM<td>MLTM<td>YHTM<td>YLTM</tr>
-<td>Humedad<td>% (int)<td>1 al 100%<td>HUM<td>DHHM<td>DLHM<td>MHHM<td>MLHM<td>YHHM<td>YLHM</tr>
-<td>Presión<td>hPa<td>700 a 1.060<td>BAR<td>DHBR<td>DLBR<td>MHBR<td>MLBR<td>YHBR<td>YLBR</tr>
-<td>Dirección Viento<td>° (int)<td>0 a 360<td>AZI</tr>
+<tr><td>Temperatura<td>°C<td>-35 a +55°C<td>TMP<td>DHTM<td>DLTM<td>MHTM<td>MLTM<td>YHTM<td>YLTM</tr>
+<tr><td>Humedad<td>% (int)<td>1 al 100%<td>HUM<td>DHHM<td>DLHM<td>MHHM<td>MLHM<td>YHHM<td>YLHM</tr>
+<tr><td>Presión<td>hPa<td>700 a 1.060<td>BAR<td>DHBR<td>DLBR<td>MHBR<td>MLBR<td>YHBR<td>YLBR</tr>
+<tr><td>Dirección Viento<td>° (int)<td>0 a 360<td>AZI</tr>
 
 </table>
 
