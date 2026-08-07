@@ -42,3 +42,4 @@ Todos los datos del cuerpo irán codificados en url-encode
 <tr><td>Índice Calidad Aire<td><td><td>AQI<td>DHAQI<td>DLAQI<td>MHAQI<td>MLAQI<td>YHAQI<td>YLAQI</tr>
 </table>
 
+* (int) = Número entero
