@@ -32,98 +32,17 @@ Todos los datos del cuerpo irán codificados en url-encode
 <tr><td>Humedad<td>% (int)<td>1 al 100%<td>HUM<td>DHHM<td>DLHM<td>MHHM<td>MLHM<td>YHHM<td>YLHM</tr>
 <tr><td>Presión<td>hPa<td>700 a 1.060<td>BAR<td>DHBR<td>DLBR<td>MHBR<td>MLBR<td>YHBR<td>YLBR</tr>
 <tr><td>Dirección Viento<td>° (int)<td>0 a 360<td>AZI</tr>
+<tr><td>Velocidad Viento<td>kmh<td>0 a 250<td>WND<td>DGST<td>MGST<td>YGST</tr>
+<tr><td>Precipitación<td>mm<td>0 a 9999<td>PCP<td>DPCP<td>MPCP<td>YPCP</tr>
+<TR><TD>Radiación Solar<td>Wm<sup>2</sup>0 a 1.380<td>SUN<td>DSUN<td><td>MSUN<td><td>YSUN</tr>
+
 
 </table>
 
 
-    },
-    "AZI": {
-        "label": "Dirección del viento",
-        "type": "int",
-        "units": "º",
-        "range": {
-            "min": 0,
-            "max": 360
-        },
-        "current": {
-            "sensor": "AZI"
-        }
-    },
-    "WND": {
-        "label": "Velocidad del viento",
-        "type": "float",
-        "units": "m/s",
-        "range": {
-            "min": 0,
-            "max": 70
-        },
-        "current": {
-            "sensor": "WND"
-        },
-        "extremes": {
-            "daily": {
-                "max": {
-                    "sensor": "DGST",
-                    "label": "Racha máxima"
-                }
-            },
-            "monthly": {
-                "max": {
-                    "sensor": "MGST",
-                    "label": "Racha máxima"
-                }
-            },
-            "yearly": {
-                "max": {
-                    "sensor": "YGST",
-                    "label": "Racha máxima"
-                }
-            }
-        }
-    },
-    "PCP": {
-        "label": "Precipitación",
-        "type": "float",
-        "units": "mm",
-        "range": {
-            "min": 0,
-            "max": 9999
-        },
-        "current": {
-            "sensor": "PCP"
-        },
-        "extremes": {
-            "daily": {
-                "max": {
-                    "sensor": "DPCP",
-                    "label": "Precipitación acumulada"
-                },
-                "range": {
-                    "min": 0,
-                    "max": 9999
-                }
-            },
-            "monthly": {
-                "max": {
-                    "sensor": "MPCP",
-                    "label": "Precipitación acumulada"
-                },
-                "range": {
-                    "min": 0,
-                    "max": 9999
-                }
-            },
-            "yearly": {
-                "max": {
-                    "sensor": "YPCP",
-                    "label": "Precipitación acumulada"
-                },
-                "range": {
-                    "min": 0,
-                    "max": 9999
-                }
-            }
-        }
+
+
+
     },
     "SUN": {
         "label": "Radiación solar",
