@@ -39,7 +39,6 @@ Todos los datos del cuerpo irán codificados en url-encode
 <tr><td>Partículas PM1<td>µg/m<sup>3</sup> (int)<td>0 a 500<td>PM1<td>DHPM1<td>DLPM1<td>MHPM1<td>MLPM1<td>YHPM1<td>YLPM1</tr>
 <tr><td>Partículas PM2.5<td>µg/m<sup>3</sup> (int)<td>0 a 500<td>PM25<td>DHPM25<td>DLPM25<td>MHPM25<td>MLPM25<td>YHPM25<td>YLPM25</tr>
 <tr><td>Partículas PM10<td>µg/m<sup>3</sup> (int)<td>0 a 500<td>PM10<td>DHPM10<td>DLPM10<td>MHPM10<td>MLPM10<td>YHPM10<td>YLPM10</tr>
-<tr><td>Índice Calidad Aire<td><td><td>AQI<td>DHAQI<td>DLAQI<td>MHAQI<td>MLAQI<td>YHAQI<td>YLAQI</tr>
 </table>
 
 * (int) = Número entero
