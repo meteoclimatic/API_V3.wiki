@@ -29,7 +29,7 @@ Todos los datos del cuerpo irán codificados en url-encode
 <th>Variable<th>Unidades<th>Rango<th>Actual<th>Máx.Diaria<th>Mín Diaria<th>Máx.Mensual<th>Mín.Mensual<th>Máx.Anual<th>Mín.Anual
 <tr>
 <tr>
-Temperatura<td>°C<td>-35 a +55°C<td>TMP<td>DHTM<td>DLTM<td>MHTM<td>MLTM<td>YHTM<td>YLTM</tr>
+<td>Temperatura<td>°C<td>-35 a +55°C<td>TMP<td>DHTM<td>DLTM<td>MHTM<td>MLTM<td>YHTM<td>YLTM</tr>
 
 
 
